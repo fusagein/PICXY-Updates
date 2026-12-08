@@ -1,6 +1,6 @@
 {
-  "Version": "2.8.3",
-  "DownloadUrl": "https://github.com/fusagein/PICXY-Updates/releases/download/v2.8.3/PICXY-Downloader-2.8.3-win64.zip",
-  "Hash": "e32e0defa8fa29fd05d802faf745de5865ddadce9eebd6910b742054702868b9",
-  "Notes": "v2.8.3: Integrated Tabler icons pack and stabilized UI themes."
+  "Version": "2.8.4",
+  "DownloadUrl": "https://github.com/fusagein/PICXY-Updates/releases/download/v2.8.4/PICXY-Downloader-2.8.4-win64.zip",
+  "Hash": "c57a0377f97c1044c5659b354d5a0fcd00897cd56d91bcc474981b80cf347273",
+  "Notes": "v2.8.4: Restored .NET 8.0 stability and resolved Windows startup rejections."
 }
