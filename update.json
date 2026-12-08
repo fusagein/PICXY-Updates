@@ -1,6 +1,6 @@
 {
-  "Version": "2.8.4",
-  "DownloadUrl": "https://github.com/fusagein/PICXY-Updates/releases/download/v2.8.4/PICXY-Downloader-2.8.4-win64.zip",
-  "Hash": "c57a0377f97c1044c5659b354d5a0fcd00897cd56d91bcc474981b80cf347273",
-  "Notes": "v2.8.4: Restored .NET 8.0 stability and resolved Windows startup rejections."
+  "Version": "2.8.5",
+  "DownloadUrl": "https://github.com/fusagein/PICXY-Updates/releases/download/v2.8.5/PICXY-Downloader-2.8.5-Portable.zip",
+  "Hash": "3e3fd5f3e2a63b6b71a6c1560395a0976e19457185f5c36791b69709ce602ada",
+  "Notes": "v2.8.5: Fixed Windows silent startup crashes using portable format, and fully applied new UI features."
 }
