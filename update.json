@@ -1,6 +1,6 @@
 {
-  "Version": "2.8.6",
-  "DownloadUrl": "https://github.com/fusagein/PICXY-Updates/releases/download/v2.8.6/PICXY-Downloader-2.8.6-win64.zip",
-  "Hash": "0f78b26082cc735d00d83de1a37b664f43fdb9b9f79d4bbef7cce5a0ec36ff6f",
-  "Notes": "v2.8.6: Completely resolved silent WPF crash caused by duplicate XAML keys. Restored single-file deployment."
+  "Version": "2.8.7",
+  "DownloadUrl": "https://github.com/fusagein/PICXY-Updates/releases/download/v2.8.7/PICXY-Downloader-2.8.7-win64.zip",
+  "Hash": "fdd212d2c4d384108f22fb3c98356c11b111243482eb2453235fd5948754bd40",
+  "Notes": "v2.8.7: Applied original Tabler icons flawlessly. Final UI and header adjustments. Restored Single EXE format."
 }
